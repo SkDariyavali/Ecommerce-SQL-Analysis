@@ -154,3 +154,15 @@ The analysis queries were executed during project development. The consolidated 
 
 ## Conclusion
 This project demonstrates a practical SQL analytics workflow from raw data preparation and relational database design to business reporting and actionable recommendations.
+
+---
+
+## Author
+
+**Shaik Dariyavali**
+
+Aspiring Data Analyst
+
+Skills: SQL | Excel | Python | Power BI | Tableau
+
+[GitHub Profile](https://github.com/SkDariyavali)
